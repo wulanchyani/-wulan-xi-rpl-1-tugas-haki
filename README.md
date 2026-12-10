@@ -22,7 +22,7 @@ Pernyataan Hak Cipta: Hak Cipta © 2026 oleh wulan Cahyani. Seluruh hak dilindun
 Merek (Trademark):
 Nama Brand: KasirKu
 Logo & Elemen Visual: Logo bergambar tangan mengepal yang memegang bendera dengan dua bintang. Menggunakan warna hitam dan kuning keemasan sebagai identitas brand yang terlihat berani dan menarik.
-<img src="fotologo.jpeg" width="350">
+<img src="IMG-20261120-WA0001(1).jpg" width="350">
 
 Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi kasir serupa dengan nama atau logo yang membingungkan konsumen.
 
